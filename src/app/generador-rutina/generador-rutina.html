@@ -1,0 +1,36 @@
+<div class="wod-container">
+    <h2>🎲 Generador de WOD</h2>
+    <p>¿No sabes qué entrenar hoy? Deja que el azar decida.</p>
+
+    <div class="filtro-box">
+        <label>Enfocar entrenamiento en:</label>
+        
+        <select [(ngModel)]="filtroSeleccionado" class="mi-select">
+            <option value="Todas">Cualquier zona (Mix)</option>
+            <option value="Tren Superior">Tren Superior</option>
+            <option value="Tren Inferior">Tren Inferior</option>
+            <option value="Cardio">Cardio</option>
+            <option value="Core">Core (Abdominales)</option>
+        </select>
+    </div>
+
+    <button (click)="generarWod()" class="btn-generar">
+        🔄 Generar Rutina
+    </button>
+
+    @if (rutinaGenerada.length > 0) {
+        <div class="lista-resultados">
+            <h3>Tu misión de hoy (@if(filtroSeleccionado !== 'Todas'){ {{filtroSeleccionado}} }):</h3>
+            
+            <div class="grid">
+                @for (ejercicio of rutinaGenerada; track ejercicio.nombre) {
+                    <div class="card-ejercicio">
+                        <span class="tag">{{ ejercicio.zona }}</span>
+                        <h4>{{ ejercicio.nombre }}</h4>
+                        <p>4 series x 12 reps</p>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+</div>

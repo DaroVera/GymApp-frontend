@@ -1,0 +1,27 @@
+nav {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+a {
+    color: #ccc; /* Color grisecito por defecto */
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+}
+
+a:hover {
+    color: white; /* Blanco al pasar el mouse */
+}
+
+/* Esta clase se activa sola gracias a routerLinkActive */
+.active {
+    color: white;
+    border-bottom: 2px solid #007bff; /* Una línea azul debajo del activo */
+    padding-bottom: 5px;
+}

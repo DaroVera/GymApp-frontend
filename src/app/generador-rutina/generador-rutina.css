@@ -1,0 +1,80 @@
+.wod-container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.btn-generar {
+    background-color: #673ab7; /* Violeta */
+    color: white;
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 4px 10px rgba(103, 58, 183, 0.3);
+}
+
+.btn-generar:hover {
+    background-color: #5e35b1;
+    transform: scale(1.05);
+}
+
+.btn-generar:active {
+    transform: scale(0.95);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card-ejercicio {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative; /* Para posicionar el tag */
+    border-left: 5px solid #ccc; /* Borde gris por defecto */
+    text-align: left;
+    animation: slideUp 0.3s ease-out;
+}
+
+/* Animación de entrada */
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.tag {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #888;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+h4 {
+    margin: 5px 0;
+    color: #333;
+}
+
+
+
+.filtro-box {
+    margin: 20px 0;
+}
+
+.mi-select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-left: 10px;
+    cursor: pointer;
+}

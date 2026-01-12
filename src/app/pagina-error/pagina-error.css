@@ -1,0 +1,28 @@
+
+.error-container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+h1 {
+    font-size: 6rem;
+    margin: 0;
+    color: #e74c3c;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.btn-volver:hover {
+    background-color: #555;
+}

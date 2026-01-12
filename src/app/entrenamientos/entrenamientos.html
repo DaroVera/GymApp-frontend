@@ -1,0 +1,55 @@
+
+
+<div style="background-color: #f0f0f0; padding: 20px; border: 1px solid #ccc; margin: 20px;">
+<h1>Aquí cargamos la lista de entrenamientos desde el backend.</h1>
+<h1>Lo  que está ocurriendo ahora es que: </h1>
+
+<h2>El componente principal: app, está mostrando al hijo: entrenamientos</h2>
+</div>
+
+<div class="card-container">   
+
+    <h2>Agenda de entrenamientos</h2>
+
+    <div class="form-container">
+
+        <h3>Nuevo ejercicio</h3>
+        <input type="text"
+               placeholder="FacePull"
+               [(ngModel)]="nuevoNombre" />
+
+        <input type="text"
+               placeholder="4 series de 12"
+               [(ngModel)]="nuevoVolumen" />
+
+        <button (click)="agregarEjercicio()">Agregar</button>
+
+
+    </div>
+
+
+
+
+
+
+    <p>Rutina cargada del día:</p>
+
+    
+    @if (rutina$ | async; as lista) {
+        
+        <ul>
+            @for (item of lista; track item.id) {
+                <li>
+                    <strong>{{ item.nombre }}</strong> 
+                    - 
+                    <span class="reps">{{ item.volumen }}</span>
+                </li>
+            } @empty {
+                <li>No tienes ejercicios asignados.</li>
+            }
+        </ul>
+
+    } @else {
+        <p style="color: blue; font-weight: bold;">⏳ Conectando con el servidor...</p>
+    }
+</div>

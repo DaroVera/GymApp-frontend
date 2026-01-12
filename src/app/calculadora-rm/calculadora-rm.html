@@ -1,0 +1,29 @@
+<div class="calculadora-container">
+    <h2>🧮 Calculadora de Fuerza (1RM)</h2>
+    <p>Estima tu peso máximo para una sola repetición.</p>
+
+    <div class="card-input">
+        
+        <div class="form-group">
+            <label>Peso levantado (kg):</label>
+            <input type="number" [(ngModel)]="peso" placeholder="Ej: 100">
+        </div>
+
+        <div class="form-group">
+            <label>Repeticiones realizadas:</label>
+            <input type="number" [(ngModel)]="reps" placeholder="Ej: 8">
+        </div>
+
+        <button (click)="calcular()">Calcular 1RM</button>
+
+    </div>
+
+    @if (resultadoRm > 0) {
+        <div class="resultado-box">
+            <h3>Tu 1RM estimado es:</h3>
+            <div class="numero-gigante">{{ resultadoRm | number:'1.0-1' }} kg</div>
+            
+            <p class="nota">Esto significa que teóricamente podrías levantar {{ resultadoRm | number:'1.0-0' }}kg una sola vez.</p>
+        </div>
+    }
+</div>

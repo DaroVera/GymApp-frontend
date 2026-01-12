@@ -1,0 +1,33 @@
+.card-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+ul {
+    list-style-type: none; /*Quita los puntos feos de la lista */
+    padding: 0;
+}
+
+li {
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.reps {
+    color: #666;
+    font-style: italic;
+    font-size: 1em;
+}
+
+.form-container {
+    background-color: #e3f2fd; /* Fondo azul suave */
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
